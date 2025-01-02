@@ -1,0 +1,4 @@
+![Screenshot 2025-01-02 172346](https://github.com/user-attachments/assets/7a454edc-f445-456d-b505-85c38ce36532)
+
+
+SSH (Secure Shell) is a protocol used in networking to securely connect and communicate with remote computers over a network. It's like a secure "doorway" to access another computer, where you can send commands, manage files, or troubleshoot issues. SSH encrypts the data, so everything you send or receive is safe from hackers. It's commonly used by system administrators to manage servers remotely and is more secure than older methods like Telnet. Think of it as a secure remote control for a computer that's far away.
