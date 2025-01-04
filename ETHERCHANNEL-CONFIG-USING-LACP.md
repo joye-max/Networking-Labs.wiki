@@ -2,4 +2,6 @@
 
 Compatibility
 PAgP: Only works between Cisco devices (or devices with Cisco features).
+
+
 LACP: Can work between devices from different manufacturers as long as they support LACP.
